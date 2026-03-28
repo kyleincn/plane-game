@@ -4,7 +4,7 @@
 
 ## 🎮 在线试玩
 
-- **GitHub Pages**: https://你的用户名.github.io/plane-game/
+- **GitHub Pages**: https://kyleincn.github.io/plane-game/
 - **Render**: https://plane-game.onrender.com
 
 ## 📱 操作方式
